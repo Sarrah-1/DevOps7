@@ -1,7 +1,5 @@
 # Lab 7 Git : Analyse de qualité du code avec SonarQube dans une chaîne CI/CD
 
-Dépôt : `https://github.com/lahsainiyassine/lab7-git`
-
 Configuration SonarQube Docker (`sonarqube-lab/docker-compose.yml`), projet Maven Java 17 + JUnit 5 (`mon-app-qualite`) avec `sonar-project.properties` et workflow GitHub Actions (`.github/workflows/sonarqube.yml`).
 
 ## Commandes principales
